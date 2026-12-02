@@ -1,0 +1,4 @@
+Target Modern NPU,Workload,Published Latency (ms),Pure Roofline Sum (ms),Extra Trees Pred (ms),Extra Trees Err%,XGBoost Pred (ms),XGBoost Err%
+Snapdragon 8 Gen 3 (Hexagon NPU),MobileNet-V3-Large,0.58,0.054,0.482,16.9,0.568,2.0
+Apple A18 Pro (Neural Engine),ResNet-50,0.9,0.5,3.612,301.3,3.449,283.2
+MediaTek Dimensity 9400 (NPU 890),MobileNet-V3-Large,0.5,0.048,0.435,13.0,0.513,2.6

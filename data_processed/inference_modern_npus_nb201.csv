@@ -1,0 +1,4 @@
+Target Modern NPU,Peak TOPS,BW (GB/s),Mean Pure Roofline (ms),Random Forest Mean (ms),Random Forest Rank Tau,XGBoost Mean (ms),XGBoost Rank Tau,Top1-vs-Top2 Agreement Tau
+Apple A18 Pro (Neural Engine),35.0,60.0,0.0309,0.1651,0.5427,0.1634,0.5438,0.9872
+Snapdragon 8 Gen 3 (Hexagon NPU),45.0,77.0,0.024,0.1286,0.5427,0.1274,0.5438,0.9872
+MediaTek Dimensity 9400 (NPU 890),50.0,85.3,0.0217,0.1161,0.5427,0.115,0.5438,0.9872

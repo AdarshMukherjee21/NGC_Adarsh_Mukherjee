@@ -1,0 +1,17 @@
+Search Space,Device,Model,ID Plain MAPE (%),ID Calibrated MAPE (%),ID Plain Tau,ID Calibrated Tau
+FBNet (Layer),Pixel 3,Extra Trees,111.6,14.6,0.8517,0.9366
+FBNet (Layer),Pixel 3,XGBoost,66.37,19.16,0.8663,0.9172
+FBNet (Layer),Eyeriss,Extra Trees,851200825286422.8,6876989734109.0,0.8576,0.8953
+FBNet (Layer),Eyeriss,XGBoost,382494372848650.6,6876989258090.2,0.8602,0.877
+FBNet (Layer),EdgeGPU,Extra Trees,15598551301972.3,468002821037.2,0.7215,0.3603
+FBNet (Layer),EdgeGPU,XGBoost,646671635315380.5,444327804835.24,0.7095,0.3684
+FBNet (Layer),Raspi 4,Extra Trees,109.61,20.94,0.8331,0.9127
+FBNet (Layer),Raspi 4,XGBoost,60.69,19.04,0.8757,0.9107
+NAS-Bench-201 (Net),EdgeTPU,Random Forest,64.28,73.32,0.5897,0.5249
+NAS-Bench-201 (Net),EdgeTPU,XGBoost,64.27,73.49,0.5898,0.526
+NAS-Bench-201 (Net),Pixel 3,Random Forest,887.0,498.44,0.7882,0.7577
+NAS-Bench-201 (Net),Pixel 3,XGBoost,885.28,483.69,0.7883,0.7591
+NAS-Bench-201 (Net),Eyeriss,Random Forest,0.01,0.05,0.9702,0.9673
+NAS-Bench-201 (Net),Eyeriss,XGBoost,0.28,0.31,0.9594,0.9595
+NAS-Bench-201 (Net),EdgeGPU,Random Forest,22.43,21.71,0.6194,0.6149
+NAS-Bench-201 (Net),EdgeGPU,XGBoost,22.37,21.61,0.6206,0.6172
